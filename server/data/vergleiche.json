@@ -315,5 +315,137 @@
    "Beide sind zum Wahrzeichen ihrer Stadt geworden und haben die Entwicklung ihres Quartiers angestoßen.",
    "Bei beiden ist das Foyer als öffentlicher Raum Teil des Entwurfs, nicht bloßer Vorraum."
   ]
+ },
+ {
+  "id": "altes-museum-neue-nationalgalerie",
+  "thema": "Der Museumsbau als Tempel - 140 Jahre dazwischen",
+  "frage": "Zwei Berliner Museen auf hohem Sockel, beide mit einer Säulenhalle davor - und doch zwei Welten.",
+  "a": "Altes Museum",
+  "b": "Neue Nationalgalerie",
+  "aspekte": [
+   {
+    "aspekt": "Bauaufgabe",
+    "a": "Erstes öffentliches Museum Preußens, 1825-1830 für die königliche Sammlung gebaut und ausdrücklich zur Bildung des Bürgertums geöffnet.",
+    "b": "Museum der Kunst des 20. Jahrhunderts, 1962-1968 als Teil des Berliner Kulturforums in Sichtweite der Mauer errichtet."
+   },
+   {
+    "aspekt": "Architekt und Haltung",
+    "a": "Karl Friedrich Schinkel sucht die gültige Form in der griechischen Antike und übersetzt sie in einen neuen Bautyp.",
+    "b": "Ludwig Mies van der Rohe sucht den universalen, von jeder Nutzung unabhängigen Raum - „weniger ist mehr“."
+   },
+   {
+    "aspekt": "Tragwerk",
+    "a": "Massivbau: achtzehn ionische Säulen aus Sandstein tragen das Gebälk, dahinter liegen gemauerte Wände und Gewölbe.",
+    "b": "Stahlbau: acht Pendelstützen tragen ein 65 x 65 m großes Kassettendach, das am Boden geschweißt und hydraulisch hochgezogen wurde."
+   },
+   {
+    "aspekt": "Hauptraum",
+    "a": "Die Rotunde nach dem Vorbild des Pantheon bildet die Mitte; der Rundgang durch die Säle ist festgelegt.",
+    "b": "Eine vollständig verglaste, stützenfreie Halle ohne feste Nutzung; die eigentlichen Ausstellungsräume liegen im Sockelgeschoss darunter."
+   },
+   {
+    "aspekt": "Verhältnis zur Stadt",
+    "a": "Die lange Säulenhalle antwortet auf Schloss, Dom und Zeughaus und fasst den Lustgarten als Platz.",
+    "b": "Der Bau steht als freistehender Solitär auf einer Granitterrasse; der Raum unter dem Dach bleibt offen zur Stadt."
+   },
+   {
+    "aspekt": "Wirkung",
+    "a": "Feierlicher Aufstieg über die Freitreppe, Blick zurück auf die Stadt - der Besucher wird selbst Teil des Bildes.",
+    "b": "Schwebendes dunkles Dach über einem gläsernen Nichts; die Konstruktion selbst ist das Thema."
+   }
+  ],
+  "gemeinsam": [
+   "Beide heben das Museum auf einen hohen Sockel und machen den Zugang über eine Freitreppe zum Teil des Erlebnisses.",
+   "Beide stellen vor den eigentlichen Baukörper eine offene Halle und schaffen damit einen Zwischenraum zwischen Stadt und Sammlung.",
+   "Beide gelten als Hauptwerke ihrer Zeit und zeigen dieselbe Haltung: der Museumsbau soll Form für die Gesellschaft sein, nicht nur Behälter für Bilder."
+  ]
+ },
+ {
+  "id": "semperoper-opera-garnier",
+  "thema": "Das Theater des Historismus",
+  "frage": "Zwei Opernhäuser aus derselben Zeit - und zwei Antworten darauf, wie ein Stadttheater aussehen soll.",
+  "a": "Zweites Hoftheater Dresden",
+  "b": "Opéra Garnier",
+  "aspekte": [
+   {
+    "aspekt": "Entstehung",
+    "a": "Gottfried Semper baute 1871-1878 den zweiten Bau an derselben Stelle, nachdem sein erstes Hoftheater 1869 abgebrannt war; ausgeführt hat ihn sein Sohn Manfred.",
+    "b": "Charles Garnier gewann 1861 einen offenen Wettbewerb als weitgehend unbekannter Architekt; der Bau wurde 1875 eröffnet."
+   },
+   {
+    "aspekt": "Stil",
+    "a": "Neorenaissance mit barocken Anklängen - für Semper die Form, die zur städtischen Repräsentation passt.",
+    "b": "Neobarock des Second Empire, überreich an Skulptur, Farbe und Vergoldung."
+   },
+   {
+    "aspekt": "Baukörper",
+    "a": "Der halbrunde Zuschauerraum tritt außen hervor; Bühnenhaus, Foyer und Saal sind als eigene Körper ablesbar.",
+    "b": "Die Folge Vestibül - Treppenhalle - Saal - Bühnenhaus liegt auf einer Achse und ist am Baukörper abzuzählen."
+   },
+   {
+    "aspekt": "Das eigentliche Thema",
+    "a": "Der Theaterbau als Stadtkrone am Platz: die Oper formt gemeinsam mit Zwinger und Hofkirche den Raum.",
+    "b": "Die Prachttreppe als Bühne für das Publikum - gesehen werden ist so wichtig wie die Vorstellung."
+   },
+   {
+    "aspekt": "Konstruktion",
+    "a": "Massivbau mit Figurenschmuck, Säulen und Quadriga; die Technik bleibt hinter der steinernen Hülle.",
+    "b": "Eiserne Dachkonstruktion und moderne Bühnentechnik, verkleidet mit Marmor, Onyx und Gold."
+   },
+   {
+    "aspekt": "Städtebau",
+    "a": "Teil eines gewachsenen barocken Ensembles an der Elbe.",
+    "b": "Schlusspunkt einer neu geschnittenen Achse in Haussmanns umgebautem Paris."
+   }
+  ],
+  "gemeinsam": [
+   "Beide zeigen den Grundsatz des Historismus: der Stil wird zur Bauaufgabe gewählt, und das Theater bekommt das festlichste Gewand.",
+   "Bei beiden ist die Funktion von außen ablesbar - Zuschauerraum, Foyer und Bühnenhaus bilden jeweils eigene Volumen.",
+   "Beide sind weniger Kunstbau als gesellschaftlicher Ort: das Bürgertum des 19. Jahrhunderts führt sich hier selbst vor."
+  ]
+ },
+ {
+  "id": "paris-1937-pavillons",
+  "thema": "Zwei Diktaturen gegenüber - Weltausstellung Paris 1937",
+  "frage": "Auf derselben Achse, unter dem Motto „Kunst und Technik im modernen Leben“, zwei Jahre vor dem Krieg.",
+  "a": "Deutscher Pavillon Paris",
+  "b": "Sowjetischer Pavillon Paris",
+  "aspekte": [
+   {
+    "aspekt": "Architekt",
+    "a": "Albert Speer, seit 1934 Chefarchitekt Hitlers.",
+    "b": "Boris Iofan, zuvor Sieger im Wettbewerb für den Palast der Sowjets; die Skulptur stammt von Vera Muchina."
+   },
+   {
+    "aspekt": "Baukörper",
+    "a": "Ein hoher, massiver, fast fensterloser Pfeilerblock, der sich wie eine Schutzmauer vor den Gegner stellt.",
+    "b": "Ein terrassenförmig ansteigender Bau, dessen Staffelung auf die Skulptur an der Spitze zuläuft."
+   },
+   {
+    "aspekt": "Bewegung",
+    "a": "Statisch und abwehrend - der Bau steht und hält.",
+    "b": "Dynamisch und vorwärtsgerichtet - der Bau läuft."
+   },
+   {
+    "aspekt": "Bekrönung",
+    "a": "Reichsadler mit Hakenkreuz über dem Turm.",
+    "b": "„Arbeiter und Kolchosbäuerin“ aus Edelstahl, Hammer und Sichel nach vorn gestreckt."
+   },
+   {
+    "aspekt": "Botschaft",
+    "a": "Stärke, Stabilität, Abwehr: Feindbild sind Bolschewismus und Moderne, das Ziel ist Ordnung unter einem Führer.",
+    "b": "Sieg des Sozialismus und der Arbeiterklasse: Feindbild sind Adel und Kapital, das Ziel die klassenlose Gesellschaft."
+   },
+   {
+    "aspekt": "Formensprache",
+    "a": "Neoklassizismus mit überhöhtem Maßstab, Natursteinverkleidung und Vierkantpfeilern.",
+    "b": "Ebenfalls klassisch gegliederter Steinbau, aber als Sockel für die Plastik gedacht."
+   }
+  ],
+  "gemeinsam": [
+   "Beide standen sich auf der Weltausstellung 1937 unmittelbar gegenüber und wurden bewusst gegeneinander entworfen.",
+   "Beide benutzen Architektur als Propaganda: ein klassisch wirkender, monumentaler Steinbau soll die eigene Politik als erfolgreich und überlegen zeigen.",
+   "Beide wurden nach der Ausstellung wieder abgebaut - geblieben sind die Fotografien, die bis heute das Bild der Konfrontation prägen."
+  ]
  }
 ]

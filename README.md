@@ -51,6 +51,11 @@ Bu PIN'ler herkese açık demo değerleridir; kurulumdan sonra değiştirin.
 - **Karteikarten** ayrıca sözlük gibi çalışır: isim, yer, mimar veya stil ile arama.
 - **Verwalten** — bauwerk düzeltme (resim adresi dahil), ilerleme sıfırlama, PIN değiştirme.
 
+Konu başlıkları ders akışını izler: **II-2 Klassizismus/Revolutionsarchitektur** (Boullée, Ledoux,
+Soane, Langhans, Schinkel, Semper, Garnier) ile başlayıp **II-13 Architektur seit den 1980ern** ile
+biter. Ayrıca **II-14 Architektinnen** başlığı var: Emilie Winkelmann'dan Lacaton & Vassal'a kadar
+kadın mimarlar, hem kart hem teori sorusu olarak.
+
 
 Probeklausur ve Schreiben bölümleri arayüzden kaldırıldı; sayfaları
 (`client/src/pages/Dashboard.jsx`, `ExamTake.jsx`, `Schreiben.jsx`), verileri ve uç noktaları
@@ -109,6 +114,9 @@ node scripts/fetch-images.js ersetzen   # Wikimedia dışı zayıf kaynakları d
 node scripts/apply-images.js            # mevcut veritabanındaki sorulara işler
 node scripts/check-images.js            # hangi soru resimsiz kaldı
 ```
+
+Veri dosyalarına yeni kart eklendiğinde resimleri de aramak gerekir; `fetch-images.js`
+sadece eksikleri dener, eskileri tekrar indirmez.
 
 `fetch-images.js` her bulduğu resmin hangi Wikipedia maddesinden geldiğini
 yazar; tam başlık eşleşmesi yerine aramadan gelen sonuçları sonunda ayrıca

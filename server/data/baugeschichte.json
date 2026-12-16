@@ -1981,6 +1981,111 @@
       "q": "36. Das Neue Frankfurt (1925–1930): Leitideen und Protagonisten",
       "a": "Initiator war Ernst May. Ziel war rationeller Massenwohnungsbau nach dem Prinzip 'Licht, Luft & Sonne' (Zeilenbau). Bekannte Siedlungen: Praunheim, Römerstadt, Westhausen. Wichtiges Element: Die Frankfurter Küche (Margarete Schütte-Lihotzky).",
       "bildSuche": "Neues Frankfurt"
+    },
+    {
+      "q": "37. Was meint der Begriff „Revolutionsarchitektur“ (1780–1820)?",
+      "a": "Eine Architektur am Ende des 18. Jahrhunderts, die nach der Französischen Revolution mit <i>reinen geometrischen Körpern</i> — Kugel, Würfel, Zylinder, Pyramide — arbeitet. Die Bauaufgabe soll sich an der Form selbst ablesen lassen (<b>architecture parlante</b>). Die meisten Entwürfe von <i>Étienne-Louis Boullée</i> und <i>Claude-Nicolas Ledoux</i> blieben Theorie und wurden nie gebaut; gerade dadurch wirken sie bis in die Moderne nach.",
+      "bildSuche": "Boullée Cenotaph Newton"
+    },
+    {
+      "q": "38. Warum gilt der Klassizismus als „erste Moderne“?",
+      "a": "Weil er nicht einfach eine weitere Stilkopie ist: Im <i>Zeitalter der Aufklärung</i> wird Architektur zum ersten Mal <b>analysiert, begründet und wissenschaftlich hergeleitet</b> statt nur überliefert. Man sucht nach dem Ursprung des Bauens, prüft die Antike kritisch (Soane, Schinkel) und fragt, welche Form einer neuen, bürgerlichen Gesellschaft angemessen ist. Diese Haltung — Vernunft, Zweifel, Suche nach dem Richtigen — ist der Ausgangspunkt der Moderne.",
+      "bildSuche": "Klassizismus Architektur Schinkel"
+    },
+    {
+      "q": "39. Altes oder Neues Museum? Die drei Bauten der Berliner Museumsinsel nicht verwechseln",
+      "a": "<i>Karl Friedrich Schinkel</i> baute 1825–1830 das Museum am Lustgarten, damals „Königliches Museum“; es heißt erst <b>Altes Museum</b>, seit 1845 nebenan das <b>Neue Museum</b> von <i>Friedrich August Stüler</i> (1843–1855) fertig wurde. Das Neue Museum wurde im Krieg zerstört und 1999–2009 von <i>David Chipperfield</i> wiederhergestellt — er baute auch die <i>James-Simon-Galerie</i> (2008–2019). In Mitschriften wird Schinkels Bau oft fälschlich „Neues Museum“ genannt.",
+      "bildSuche": "Altes Museum Berlin Schinkel"
+    },
+    {
+      "q": "40. Was besagt die „Urhütte“ von Marc-Antoine Laugier (1753)?",
+      "a": "Laugier führt die Architektur auf eine <b>Urhütte</b> aus vier Baumstämmen, Querbalken und Satteldach zurück. Alles, was darüber hinausgeht — Sockel, Pilaster, Nischen, Dekor — sei überflüssig. Daraus folgt der Gedanke, dass die Säule <i>tragen</i> und nicht schmücken soll: die erste rationale Begründung der Form und ein Fundament für Klassizismus wie Moderne.",
+      "bildSuche": "Laugier Urhütte primitive hut"
+    },
+    {
+      "q": "41. Was ist Gottfried Sempers Bekleidungstheorie (1863)?",
+      "a": "Semper unterscheidet in <i>„Der Stil in den technischen und tektonischen Künsten“</i> zwischen <b>Kern</b> (Konstruktion, Tragwerk) und <b>Bekleidung</b> (Wand, Fläche, Ornament). Der Ursprung der Wand sei nicht die Mauer, sondern das <i>geknüpfte Textil</i>; die Konstruktion werde seit jeher umhüllt. Damit lässt sich erklären, warum eine Eisenkonstruktion ein steinernes Kleid tragen darf — und warum die Moderne später genau das ablehnt.",
+      "bildSuche": "Gottfried Semper Bekleidungstheorie"
+    },
+    {
+      "q": "42. Welche Positionen vertreten Ruskin und Viollet-le-Duc im 19. Jahrhundert?",
+      "a": "<i>John Ruskin</i> (<b>Seven Lamps of Architecture</b>, 1849; <b>Stones of Venice</b>, 1851) verteidigt das Handwerk, das Material und die gewachsene, „ehrliche“ Bauweise gegen die Maschine — daraus entsteht Arts and Crafts. <i>Eugène Viollet-le-Duc</i> (<b>Entretiens sur l'architecture</b>, 1863–1872) geht vom Gegenpol aus: die <i>Konstruktion</i> erzeugt die Form; er überträgt das gotische Rippengewölbe auf Eisen und begründet damit den Weg zum Ingenieurbau.",
+      "bildSuche": "Viollet-le-Duc Entretiens sur l'architecture"
+    },
+    {
+      "q": "43. Wofür steht der Historismus — am Beispiel Semperoper und Opéra Garnier?",
+      "a": "Für die <b>Wahl des Stils nach Bauaufgabe</b>: Theater, Bahnhof, Museum und Rathaus bekommen jeweils ein passendes historisches Gewand. Sempers <i>Zweites Hoftheater Dresden</i> (1871–1878) zeigt den halbrunden Zuschauerraum außen und kleidet ihn in Neorenaissance; <i>Charles Garniers</i> Pariser Oper (1861–1875) macht aus Treppenhalle und Foyer ein neobarockes Schaustück der Gesellschaft. In beiden Fällen ist die Funktion von außen ablesbar — die Fassade bleibt trotzdem Repräsentation.",
+      "bildSuche": "Semperoper Dresden"
+    },
+    {
+      "q": "44. Deutscher Werkbund 1907 und Werkbundausstellung Köln 1914 — worum ging der Streit?",
+      "a": "Der Werkbund wollte <i>Architekten, Künstler, Designer und Industrie</i> zusammenbringen und die Qualität industriell gefertigter Produkte heben. Auf der Kölner Ausstellung 1914 (rund 30 Mustergebäude, u. a. die <b>Musterfabrik</b> von Gropius und Meyer und das <b>Glashaus</b> von Bruno Taut) brach der <i>Typisierungsstreit</i> aus: <b>Hermann Muthesius</b> forderte genormte Typen für die Massenproduktion, <b>Henry van de Velde</b> verteidigte die individuelle künstlerische Form. Der Konflikt zieht sich durch die ganze Moderne.",
+      "bildSuche": "Werkbundausstellung Köln 1914"
+    },
+    {
+      "q": "45. Welche fünf Punkte formulierte Le Corbusier für eine neue Architektur?",
+      "a": "<b>1. Pilotis</b> (Stützen heben den Bau vom Boden ab), <b>2. Dachgarten</b> (die bebaute Fläche kehrt oben zurück), <b>3. freier Grundriss</b> (die Wände tragen nicht mehr), <b>4. freie Fassade</b> (die Hülle ist vom Skelett gelöst), <b>5. Langfenster</b> (das Band läuft ungestört um das Haus). Möglich wird das alles durch das <i>Stahlbetonskelett</i>; die <b>Villa Savoye</b> (1928–1931) führt alle fünf Punkte zusammen vor.",
+      "bildSuche": "Villa Savoye Poissy"
+    },
+    {
+      "q": "46. Weißenhofsiedlung 1927 und WUWA Breslau 1929 — was sollten die Werkbundsiedlungen zeigen?",
+      "a": "Es waren <b>bewohnbare Ausstellungen</b>. In Stuttgart leitete <i>Mies van der Rohe</i> 1927 die Schau „Die Wohnung“: 17 Architekten — darunter Le Corbusier, Gropius, Oud, Scharoun — bauten je ein Haus, dazu gestaltete <i>Lilly Reich</i> die Innenräume. Zwei Jahre später entstand nach demselben Vorbild die <b>WUWA</b> in Breslau mit Scharouns Ledigenwohnheim. Gezeigt wurden nicht Stile, sondern <i>Grundrisse, Bauweisen und Lebensformen</i>.",
+      "bildSuche": "Weissenhofsiedlung Stuttgart 1927"
+    },
+    {
+      "q": "47. Weltausstellung Paris 1937: Was passierte zwischen deutschem und sowjetischem Pavillon?",
+      "a": "Beide Pavillons standen sich unter dem Motto „Kunst und Technik im modernen Leben“ <b>direkt gegenüber</b> — und beide Staaten wollten ihre Politik als erfolgreich vorführen. <i>Albert Speers</i> deutscher Pavillon ist ein hoher, massiver, fensterloser Pfeilerblock mit Reichsadler: Stärke, Stabilität, Abwehr. <i>Boris Iofans</i> sowjetischer Pavillon staffelt sich dynamisch nach oben zu Vera Muchinas Skulptur „Arbeiter und Kolchosbäuerin“: Vorwärtsbewegung und Sieg der Arbeiterklasse. Zwei Jahre vor dem Krieg wurde Architektur hier zur Konfrontation; beide Bauten sind heute abgerissen.",
+      "bildSuche": "Exposition Paris 1937 German Soviet pavilion"
+    },
+    {
+      "q": "48. Was sind die „Sieben Schwestern“ und der Zuckerbäckerstil?",
+      "a": "Sieben Hochhäuser, die in Moskau zwischen <b>1947 und 1953</b> auf Stalins Anweisung entstanden — Universität, Ministerien, Hotels und Wohnhäuser, u. a. von <i>Lew Rudnew</i> und <i>Dmitri Tschetschulin</i>. Sie sollten als <b>Machtdemonstration</b> wirken und sind bewusst das Gegenbild zum transparenten Glasbau des Westens: gestaffelte Baukörper, Turmspitzen, reicher Natursteindekor. Dieselbe Sprache wurde als Geschenk exportiert — etwa der <i>Palast der Kultur und Wissenschaft</i> in Warschau (1952–1955).",
+      "bildSuche": "Seven Sisters Moscow Stalin skyscrapers"
+    },
+    {
+      "q": "49. Wie kam die DDR von der „Nationalen Tradition“ zum Plattenbau?",
+      "a": "Bis Mitte der 1950er galt der <b>Sozialistische Realismus</b>: „national in der Form, sozialistisch im Inhalt“, mit Säulen, Gesimsen und Hofstruktur wie an der <i>Stalinallee</i>. Nach Stalins Tod und Chruschtschows Abkehr vom Dekor lautete die Vorgabe <b>besser, billiger und schneller bauen</b>. Die Folge: <i>industrieller Plattenbau</i>, Großtafeln aus dem Werk, Typenreihen wie <b>WBS 70</b> und Großsiedlungen wie <i>Berlin-Marzahn</i> (ab 1977). Repräsentation blieb den Kulturbauten vorbehalten.",
+      "bildSuche": "Plattenbau WBS 70 DDR"
+    },
+    {
+      "q": "50. Was wollten die Metabolisten (ab 1960)?",
+      "a": "Eine Gruppe junger japanischer Architekten und Designer — <i>Kenzo Tange</i> im Hintergrund, <i>Kisho Kurokawa</i>, <i>Kiyonori Kikutake</i>, <i>Arata Isozaki</i> — suchte nach dem Wiederaufbau eine Architektur, die <b>wächst und sich erneuert wie ein Organismus</b>. Ein dauerhafter Kern (Erschließung, Technik) trägt <i>austauschbare Module</i>, die bei Bedarf ersetzt werden. Gebaut wurde davon wenig; der <b>Nakagin Capsule Tower</b> (1970) blieb das Hauptbeispiel — und wurde 2022 doch abgerissen, weil die Kapseln nie getauscht wurden.",
+      "bildSuche": "Nakagin Capsule Tower Tokyo"
+    },
+    {
+      "q": "51. Warum kommen Architektinnen in der Baugeschichte so selten vor?",
+      "a": "Nicht, weil es sie nicht gab, sondern wegen dreier Hürden. <b>Zugang:</b> Frauen wurden an deutschen Technischen Hochschulen erst ab etwa 1909 regulär zum Architekturstudium zugelassen — <i>Elisabeth von Knobelsdorff</i> legte 1911 als erste in Preußen das Examen ab, <i>Emilie Winkelmann</i> führte ab 1907 ohne Abschluss das erste eigene Büro einer Frau in Deutschland. <b>Zuschreibung:</b> Arbeiten in Partnerschaften liefen unter dem Namen des Mannes (Lilly Reich/Mies, Charlotte Perriand/Le Corbusier, Denise Scott Brown/Robert Venturi). <b>Bauaufgaben:</b> Frauen bekamen vor allem Wohnungsbau, Innenausbau, Schulen und Kindergärten — also genau die Felder, die die klassische Baugeschichte lange nicht erzählte.",
+      "bildSuche": "Frauen Architektinnen Geschichte"
+    },
+    {
+      "q": "52. Margarete Schütte-Lihotzky — warum ist sie mehr als die Frankfurter Küche?",
+      "a": "Sie war die <b>erste Architektin Österreichs</b> und kam über den Siedlungs- und Wohnungsbau für Arbeiterfamilien zur Rationalisierung der Wohnung. Die <b>Frankfurter Küche</b> (1926) entstand in <i>Ernst Mays</i> Team für das „Neue Frankfurt“ und wurde rund 10.000-mal eingebaut: Zeitstudien, kurze Wege, 6,5 m² — die erste Einbauküche der Welt. Danach ging sie mit der Brigade May in die Sowjetunion, arbeitete im Widerstand gegen den Nationalsozialismus, wurde 1941 von der Gestapo verhaftet und überlebte das Zuchthaus. Ihre Küche war als <i>Entlastung</i> der Frau gedacht — kritisiert wird bis heute, dass sie sie zugleich allein in der Küche festschreibt.",
+      "bildSuche": "Margarete Schütte-Lihotzky"
+    },
+    {
+      "q": "53. Welche Rolle spielte Lilly Reich?",
+      "a": "Sie war Werkbund-Mitglied, leitete 1927 die Ausstellung <b>„Die Wohnung“</b> an der Weißenhofsiedlung und arbeitete ab 1927 eng mit <i>Mies van der Rohe</i> zusammen: <b>Café Samt und Seide</b> (1927), die Ausstattung des <i>Barcelona-Pavillons</i> und des <i>Hauses Tugendhat</i>, Möbelentwürfe. Ab 1932 leitete sie am <b>Bauhaus</b> die Ausbau- und Webereiabteilung. Ihr Anteil an gemeinsamen Arbeiten wurde jahrzehntelang nicht genannt — ein Musterfall für die Zuschreibungsfrage in der Moderne.",
+      "bildSuche": "Lilly Reich"
+    },
+    {
+      "q": "54. Eileen Gray, Charlotte Perriand, Denise Scott Brown — wofür stehen sie?",
+      "a": "<b>Eileen Gray</b> baute mit <i>E.1027</i> (1926–1929) in Roquebrune ein Haus, das die fünf Punkte zugleich erfüllt und kritisiert: gegen die „Wohnmaschine“ setzt sie Atmosphäre, Möbel und Gebrauch — Le Corbusier übermalte es später eigenmächtig mit Wandbildern. <b>Charlotte Perriand</b> entwarf im Atelier Le Corbusier die Ausstattung der modernen Wohnung (1929), aus der die Stahlrohrklassiker LC4 und LC7 stammen. <b>Denise Scott Brown</b> schrieb mit Robert Venturi <i>Learning from Las Vegas</i> (1972) und begründete die Postmoderne mit — der Pritzker-Preis 1991 ging trotzdem nur an Venturi.",
+      "bildSuche": "Eileen Gray E1027"
+    },
+    {
+      "q": "55. Welche Architektinnen prägten die Nachkriegszeit in Ost und West?",
+      "a": "In der DDR gewann <b>Iris Dullin-Grund</b> 1959 mit 23 Jahren den Wettbewerb für das <i>Haus der Kultur und Bildung</i> in Neubrandenburg (1963–1965) und wurde dort Stadtarchitektin. In Westberlin arbeitete <b>Sigrid Kressmann-Zschach</b> zugleich als Architektin und Bauunternehmerin und errichtete den <i>Steglitzer Kreisel</i> (1968–1980). In den Niederlanden plante die am Bauhaus ausgebildete <b>Lotte Stam-Beese</b> ab 1949 den Rotterdamer Stadtteil <i>Pendrecht</i>, in Indien entwarfen <b>Jane Drew</b> und Maxwell Fry die Wohnsektoren von <i>Chandigarh</i>, in Brasilien baute <b>Lina Bo Bardi</b> das <i>MASP</i> und <i>SESC Pompéia</i>.",
+      "bildSuche": "Iris Grund Neubrandenburg Architektin"
+    },
+    {
+      "q": "56. Welche Architektinnen bestimmen die Gegenwart?",
+      "a": "<b>Zaha Hadid</b> (Pritzker-Preis 2004) ging von der <i>Feuerwache Vitra</i> (1994) zur parametrischen Form; <b>Kazuyo Sejima</b> mit SANAA (2010) baut radikal leichte, transparente Räume wie das <i>Rolex Learning Center</i>; <b>Yvonne Farrell und Shelley McNamara</b> (Grafton Architects, 2020) stehen für sorgfältig konstruierte öffentliche Bauten; <b>Anne Lacaton</b> (Lacaton & Vassal, 2021) für den Grundsatz <i>„niemals abreißen“</i> und die Verwandlung von Sozialwohnungen wie in Bordeaux; <b>Charlotte Frank</b> entwarf mit Axel Schultes das <i>Bundeskanzleramt</i> (1997–2001).",
+      "bildSuche": "Zaha Hadid Vitra Feuerwehrhaus"
+    },
+    {
+      "q": "57. Wie beantworte ich in der Klausur eine Bild- oder Stilfrage?",
+      "a": "Nicht mit Stichwörtern, sondern mit <b>mindestens vier vollständigen Sätzen</b> aus verschiedenen Richtungen: <b>1.</b> Baukörper und Form („Der Baukörper ist gegliedert in …“), <b>2.</b> Material und Konstruktion („Auffällig sind …“), <b>3.</b> Fassade, Raum oder Städtebau („Der Raum ist organisiert durch …“), <b>4.</b> Epoche und Einordnung („Typisch für die Epoche ist … / Daran erkennt man …“). Zu jedem Bauwerk gehören außerdem <i>Architekt:in, Name und Bauzeit</i> — und die Fähigkeit, es zeitlich <b>vorher/nachher</b> einzuordnen, statt alles auswendig zu lernen.",
+      "bildSuche": "Architektur Bildanalyse"
     }
   ],
   "zeynepSpecialQuestions": [
