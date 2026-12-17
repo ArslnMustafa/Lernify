@@ -489,6 +489,11 @@
   "quelle": "de.wikimedia/wikipedia: Bartning-Notkirche",
   "treffer": "Suche"
  },
+ "theorie:15": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Bonn_Bundestag.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Bundeshaus (Bonn)",
+  "treffer": "Suche"
+ },
  "theorie:2": {
   "image": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Fagus_Gropius_Hauptgebaeude_200705_wiki_front.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "quelle": "de.wikimedia/wikipedia: Moderne (Architektur)",
