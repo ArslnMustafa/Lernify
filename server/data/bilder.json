@@ -289,6 +289,11 @@
   "quelle": "de.wikimedia/wikipedia: Kölner Werkbundausstellung",
   "treffer": "Suche"
  },
+ "karte:Musée d'Orsay": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Pary%C5%BC_orsay.JPG/1920px-Pary%C5%BC_orsay.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Musée d’Orsay",
+  "treffer": "Titel"
+ },
  "karte:Nakagin Capsule Tower": {
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Nakagin.jpg/1920px-Nakagin.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "quelle": "de.wikimedia/wikipedia: Nakagin Capsule Tower",
@@ -384,6 +389,11 @@
   "quelle": "de.wikimedia/wikipedia: Dreischeibenhaus",
   "treffer": "Suche"
  },
+ "karte:Transformation Grand Parc": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Pavell%C3%B3_Mies_22.JPG/1920px-Pavell%C3%B3_Mies_22.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Preis der Europäischen Union für zeitgenössische Architektur",
+  "treffer": "Suche"
+ },
  "karte:US-Generalkonsulat Frankfurt": {
   "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/911_Memorial_at_U.S._Consulate_General_Frankfurt%2C_Presenting_colors.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "quelle": "de.wikimedia/wikipedia: Amerikanisches Generalkonsulat in Frankfurt",
@@ -448,5 +458,75 @@
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Dresden_-_Semperoper_-_2013.jpg/1920px-Dresden_-_Semperoper_-_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "quelle": "en.wikimedia/wikipedia: Semperoper",
   "treffer": "Titel"
+ },
+ "theorie:1": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/St_Antony.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Industrialisierung",
+  "treffer": "Titel"
+ },
+ "theorie:10": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Essen_Margarethenhoehe_Lage.svg/1920px-Essen_Margarethenhoehe_Lage.svg.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Margarethenhöhe",
+  "treffer": "Suche"
+ },
+ "theorie:11": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Bundesarchiv_Bild_146-1986-029-02%2C_%22Germania%22%2C_Modell_%22Gro%C3%9Fe_Halle%22.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Welthauptstadt Germania",
+  "treffer": "Titel"
+ },
+ "theorie:12": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Berlin_Finanzministerium_Wilhelmstr_asv2019-07.jpg/1920px-Berlin_Finanzministerium_Wilhelmstr_asv2019-07.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Architektur in der Zeit des Nationalsozialismus",
+  "treffer": "Titel"
+ },
+ "theorie:13": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Bundesarchiv_Bild_146-1979-096-13A%2C_Reichsautobahn%2C_Saalebr%C3%BCcke_bei_Hirschberg.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Reichsautobahn",
+  "treffer": "Titel"
+ },
+ "theorie:14": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Bundesarchiv_Bild_183-15578-0001%2C_Rostock%2C_Barnsdorf%2C_Johanniskirche.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Bartning-Notkirche",
+  "treffer": "Suche"
+ },
+ "theorie:2": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Fagus_Gropius_Hauptgebaeude_200705_wiki_front.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Moderne (Architektur)",
+  "treffer": "Suche"
+ },
+ "theorie:3": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Dessau_Bauhaus-Geb%C3%A4ude_asv2024-06_img1.jpg/1920px-Dessau_Bauhaus-Geb%C3%A4ude_asv2024-06_img1.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Bauhausgebäude Dessau",
+  "treffer": "Titel"
+ },
+ "theorie:4": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Zehlendorf_Wilskistra%C3%9Fe-003.JPG/1920px-Zehlendorf_Wilskistra%C3%9Fe-003.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Neues Bauen",
+  "treffer": "Titel"
+ },
+ "theorie:5": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Fotothek_df_roe-neg_0006271_040_Portr%C3%A4t_einer_Architektin_beim_Erstellen_einer_K.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Architekt",
+  "treffer": "Suche"
+ },
+ "theorie:6": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Bauhaus-Signet.svg/1920px-Bauhaus-Signet.svg.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Bauhaus",
+  "treffer": "Titel"
+ },
+ "theorie:7": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Bauhaus-Signet.svg/1920px-Bauhaus-Signet.svg.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Bauhaus",
+  "treffer": "Suche"
+ },
+ "theorie:8": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Das_Triadische_Ballett%2C_Plakat_f%C3%BCr_eine_geplante_Auff%C3%BChrung_1924.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Triadisches Ballett",
+  "treffer": "Titel"
+ },
+ "theorie:9": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Gemarkung_Hellerau_in_Dresden.svg/1920px-Gemarkung_Hellerau_in_Dresden.svg.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Hellerau",
+  "treffer": "Suche"
  }
 }
