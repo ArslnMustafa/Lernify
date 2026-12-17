@@ -1,0 +1,437 @@
+{
+ "karte:Altes Museum": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Altes_Museum%2C_Berlin_2012.jpg/1920px-Altes_Museum%2C_Berlin_2012.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Altes Museum",
+  "treffer": "Titel"
+ },
+ "karte:Arbeitersiedlung Saltaire": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Bramley_Shopping_Centre_-_geograph.org.uk_-_387511.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Bramley (West Yorkshire)",
+  "treffer": "Suche"
+ },
+ "karte:BRD-Pavillons Brüssel": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/6/61/Crystal_Palace_-_Queen_Victoria_opens_the_Great_Exhibition.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Weltausstellung",
+  "treffer": "Suche"
+ },
+ "karte:Bahnhof Frankfurt": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Hauptbahnhof_Frankfurt.jpg/1920px-Hauptbahnhof_Frankfurt.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Frankfurt (Main) Hauptbahnhof",
+  "treffer": "Titel"
+ },
+ "karte:Berliner Philharmonie": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Berlin_Philharmonie_asv2018-05_img1.jpg/1920px-Berlin_Philharmonie_asv2018-05_img1.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Berliner Philharmonie",
+  "treffer": "Titel"
+ },
+ "karte:Bibliothèque nationale": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Biblioth%C3%A8que_Mitterrand_Mai_2022.jpg/1920px-Biblioth%C3%A8que_Mitterrand_Mai_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "en.wikimedia/wikipedia: Bibliothèque nationale de France",
+  "treffer": "Titel"
+ },
+ "karte:Bicton Park Palmenhaus": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/BictonChurchDevon.JPG/1920px-BictonChurchDevon.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "en.wikimedia/wikipedia: Bicton, Devon",
+  "treffer": "Suche"
+ },
+ "karte:Brandenburger Tor": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Brandenburger_Tor_%281988%29.jpg/1920px-Brandenburger_Tor_%281988%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Brandenburger Tor",
+  "treffer": "Titel"
+ },
+ "karte:Brasília - Masterplan": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/Bras%C3%ADlia%2C_Brasil.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Plano Piloto",
+  "treffer": "Suche"
+ },
+ "karte:Bundeskanzleramt": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/DEgov-BKAmt-Logo.svg/1920px-DEgov-BKAmt-Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "en.wikimedia/wikipedia: Federal Chancellery of Germany",
+  "treffer": "Titel"
+ },
+ "karte:CIAM - Existenzminimum": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Weissenhof-Luftbild-2004.01.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Congrès Internationaux d’Architecture Moderne",
+  "treffer": "Titel"
+ },
+ "karte:Café Samt und Seide": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Hugo_Erfurth_-_Portrait_Ludwig_Mies_van_der_Rohe%2C_1934.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Ludwig Mies van der Rohe",
+  "treffer": "Suche"
+ },
+ "karte:Centre Georges Pompidou": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Le_logo_du_Centre_Pompidou_redessin%C3%A9_en_2019_%285_bandes%29.svg/1920px-Le_logo_du_Centre_Pompidou_redessin%C3%A9_en_2019_%285_bandes%29.svg.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Centre Georges-Pompidou",
+  "treffer": "Titel"
+ },
+ "karte:Chiswick House": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Chiswick_House.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Chiswick House",
+  "treffer": "Titel"
+ },
+ "karte:Clifton Bridge": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Clifton_Suspension_Bridge_from_the_air.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Clifton Suspension Bridge",
+  "treffer": "Titel"
+ },
+ "karte:Cluster in the Air": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/ARATA_ISOZAKI%2C_ARCHITECT_01.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Arata Isozaki",
+  "treffer": "Titel"
+ },
+ "karte:Coalbrookdale Bridge": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Iron_Bridge_east_side_in_February_2019_%28cropped%29.jpg/1920px-Iron_Bridge_east_side_in_February_2019_%28cropped%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: The Iron Bridge",
+  "treffer": "Titel"
+ },
+ "karte:Das Neue Frankfurt": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Coat_of_arms_of_Frankfurt_%28temporarily_in_Weimar_Republic%29.svg/1920px-Coat_of_arms_of_Frankfurt_%28temporarily_in_Weimar_Republic%29.svg.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Neues Frankfurt",
+  "treffer": "Titel"
+ },
+ "karte:Deutscher Pavillon Lüttich": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/LuikVlag.svg/1920px-LuikVlag.svg.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Lüttich",
+  "treffer": "Suche"
+ },
+ "karte:Deutscher Pavillon Paris": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Paris-Expo-1937-carte_postale-00.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Weltfachausstellung Paris 1937",
+  "treffer": "Suche"
+ },
+ "karte:Doppelhaus Weißenhof": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Weissenhof-Luftbild-2004.01.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Weißenhofsiedlung",
+  "treffer": "Suche"
+ },
+ "karte:Duck vs. Decorated Shed": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Big_Duck_2018_05.jpg/1920px-Big_Duck_2018_05.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Big Duck",
+  "treffer": "Suche"
+ },
+ "karte:Ernst-Ludwig-Haus": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Darmstadt_Mathildenh%C3%B6he.jpg/1920px-Darmstadt_Mathildenh%C3%B6he.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Darmstädter Künstlerkolonie Mathildenhöhe",
+  "treffer": "Suche"
+ },
+ "karte:Frankfurter Tor / Stalinallee": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Berlin_karlmarxallee_kl.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Karl-Marx-Allee",
+  "treffer": "Suche"
+ },
+ "karte:Friedrichswerdersche Kirche": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Berlin-Mitte_Friedrichswerdersche_Kirche_asv2023-09_img1.jpg/1920px-Berlin-Mitte_Friedrichswerdersche_Kirche_asv2023-09_img1.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Friedrichswerdersche Kirche",
+  "treffer": "Titel"
+ },
+ "karte:Garden City Concept": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Ebenezer_Howard_%281850%E2%80%931928%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Ebenezer Howard",
+  "treffer": "Suche"
+ },
+ "karte:Gartenstadt Hellerau": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Gemarkung_Hellerau_in_Dresden.svg/1920px-Gemarkung_Hellerau_in_Dresden.svg.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Hellerau",
+  "treffer": "Suche"
+ },
+ "karte:Geschwister-Scholl-Schule": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/DSC02442_Platz_der_wei%C3%9Fen_Rose_-_Geschwister_Scholl_Schule.jpg/1920px-DSC02442_Platz_der_wei%C3%9Fen_Rose_-_Geschwister_Scholl_Schule.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Geschwister-Scholl-Schule",
+  "treffer": "Titel"
+ },
+ "karte:Grindel-Hochhäuser": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Grindelhochhaus1.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Grindelhochhäuser",
+  "treffer": "Titel"
+ },
+ "karte:Große Halle": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Bundesarchiv_Bild_146-1986-029-02%2C_%22Germania%22%2C_Modell_%22Gro%C3%9Fe_Halle%22.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Große Halle",
+  "treffer": "Titel"
+ },
+ "karte:Großsiedlung Berlin-Marzahn": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Marzahn_aus_OSM_Maerz_2011.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Liste der Straßen und Plätze in Berlin-Marzahn",
+  "treffer": "Suche"
+ },
+ "karte:Hansaviertel / Interbau": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Berlin_Mitte_Hansaviertel.svg/1920px-Berlin_Mitte_Hansaviertel.svg.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Berlin-Hansaviertel",
+  "treffer": "Suche"
+ },
+ "karte:Haus Ozenfant": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/0/06/Portrait_of_artists_Leonora_Carrington_and_Karena_Karras.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Leonora Carrington",
+  "treffer": "Suche"
+ },
+ "karte:Haus Tugendhat": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/VT16_PD_zahrada.jpg/1920px-VT16_PD_zahrada.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Villa Tugendhat",
+  "treffer": "Titel"
+ },
+ "karte:Haus der Deutschen Kunst": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Haus_der_Kunst_%28M%C3%BCnchen%29.jpg/1920px-Haus_der_Kunst_%28M%C3%BCnchen%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Haus der Kunst",
+  "treffer": "Titel"
+ },
+ "karte:Haus des Lehrers + Kongresshalle": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Haus_des_Lehrers_%28Berlin-Mitte%29.Blick_vom_Fernsehturm.09011381.ajb.jpg/1920px-Haus_des_Lehrers_%28Berlin-Mitte%29.Blick_vom_Fernsehturm.09011381.ajb.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Haus des Lehrers",
+  "treffer": "Suche"
+ },
+ "karte:Haus in der Sonne": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/20170430220DR_Radebeul_Haus_in_der_Sonne_Weinbergstr_44.jpg/1920px-20170430220DR_Radebeul_Haus_in_der_Sonne_Weinbergstr_44.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Haus in der Sonne",
+  "treffer": "Titel"
+ },
+ "karte:Haus und Museum Sir John Soane": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Thomas_Lawrence_John_Soane.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: John Soane",
+  "treffer": "Suche"
+ },
+ "karte:Humboldtforum / Berliner Schloss": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Humboldt_Forum_Foyer-002.jpg/1920px-Humboldt_Forum_Foyer-002.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Humboldt Forum",
+  "treffer": "Suche"
+ },
+ "karte:Hutfabrik Luckenwalde": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Hutfabrik_Friedrich_Steinberg_Herrmann_%26_Co.jpg/1920px-Hutfabrik_Friedrich_Steinberg_Herrmann_%26_Co.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Hutfabrik Friedrich Steinberg, Herrmann & Co.",
+  "treffer": "Suche"
+ },
+ "karte:I.G. Farben": {
+  "image": "https://thumb.wikimedia.org/wikipedia/de/thumb/a/a3/IG_Farben_Logo_001.svg/1920px-IG_Farben_Logo_001.svg.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: I.G. Farben",
+  "treffer": "Titel"
+ },
+ "karte:Jahrhunderthalle": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Jahrhunderthalle_Frankfurt.jpg/1920px-Jahrhunderthalle_Frankfurt.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "en.wikimedia/wikipedia: Centennial Hall (Frankfurt)",
+  "treffer": "Titel"
+ },
+ "karte:James-Simon-Galerie": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Berlin_James-Simon-Galerie_asv2019-07_img2.jpg/1920px-Berlin_James-Simon-Galerie_asv2019-07_img2.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: James-Simon-Galerie",
+  "treffer": "Titel"
+ },
+ "karte:Kanzlerbungalow": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Bundesarchiv_B_145_Bild-F057336-0002%2C_Bonn%2C_Kanzler-Bungalow.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Kanzlerbungalow",
+  "treffer": "Titel"
+ },
+ "karte:Kaufmann House": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Kaufman_Desert_Home_cropped.jpg/1920px-Kaufman_Desert_Home_cropped.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Kaufmann Desert House",
+  "treffer": "Titel"
+ },
+ "karte:Kenotaph für Newton": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Interior4.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Kenotaph",
+  "treffer": "Suche"
+ },
+ "karte:Kongresspalast des Kremls": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/0966_-_Moskau_2015_-_Kreml_%2825796953994%29.jpg/1920px-0966_-_Moskau_2015_-_Kreml_%2825796953994%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Staatlicher Kremlpalast",
+  "treffer": "Titel"
+ },
+ "karte:Kulturhaus Maxhütte": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Bundesarchiv_Bild_183-W0128-309%2C_Unterwellenborn%2C_Maxh%C3%BCtte.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Maxhütte (Unterwellenborn)",
+  "treffer": "Titel"
+ },
+ "karte:Kulturpalast Dresden": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Kulturpalast_gesehen_vom_Altmarkt.jpg/1920px-Kulturpalast_gesehen_vom_Altmarkt.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Kulturpalast (Dresden)",
+  "treffer": "Titel"
+ },
+ "karte:Lake Shore Drive Apartments": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/860-880_Lake_Shore_Drive.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: 860–880 Lake Shore Drive Apartments",
+  "treffer": "Titel"
+ },
+ "karte:Lomonossow-Universität": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Moscow_State_University.jpg/1920px-Moscow_State_University.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Lomonossow-Universität Moskau",
+  "treffer": "Titel"
+ },
+ "karte:Magnitogorsk": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Flag_of_Magnitogorsk_%28Chelyabinsk_oblast%29.svg/1920px-Flag_of_Magnitogorsk_%28Chelyabinsk_oblast%29.svg.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Magnitogorsk",
+  "treffer": "Titel"
+ },
+ "karte:Margaretenhöhe": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Luch_an_der_Margaretenh%C3%B6he_%288%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Luch an der Margaretenhöhe",
+  "treffer": "Titel"
+ },
+ "karte:Menai Suspension Bridge": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Menai_Suspension_Bridge_Dec_09.JPG/1920px-Menai_Suspension_Bridge_Dec_09.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Menai Suspension Bridge",
+  "treffer": "Titel"
+ },
+ "karte:Monument III. Internationale": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Tatlin%27s_Tower_maket_1919_year.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Monument für die Dritte Internationale",
+  "treffer": "Titel"
+ },
+ "karte:Museo Castelvecchio": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/Carlo_Scarpa_1954.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Carlo Scarpa",
+  "treffer": "Suche"
+ },
+ "karte:Musterfabrik Werkbundausstellung Köln": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Werkbund_Lageplan_1.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Kölner Werkbundausstellung",
+  "treffer": "Suche"
+ },
+ "karte:Nakagin Capsule Tower": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Nakagin.jpg/1920px-Nakagin.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Nakagin Capsule Tower",
+  "treffer": "Titel"
+ },
+ "karte:Neue Reichskanzlei": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Bundesarchiv_Bild_183-E04492%2C_Berlin%2C_Neue_Reichskanzlei.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Neue Reichskanzlei",
+  "treffer": "Titel"
+ },
+ "karte:Niederländischer Pavillon Expo 2000": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/WoZoCo_Osdorp%28Amsterdam%29-msu-9247-.jpg/1920px-WoZoCo_Osdorp%28Amsterdam%29-msu-9247-.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: MVRDV",
+  "treffer": "Suche"
+ },
+ "karte:Opéra Garnier": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Paris_Palais_Garnier_2010-04-06_16.55.07.jpg/1920px-Paris_Palais_Garnier_2010-04-06_16.55.07.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Opéra Garnier",
+  "treffer": "Titel"
+ },
+ "karte:Ost-West-Straße": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Hamburg_Willy-Brandt-Stra%C3%9Fe_07.jpg/1920px-Hamburg_Willy-Brandt-Stra%C3%9Fe_07.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Ost-West-Straße (Hamburg)",
+  "treffer": "Suche"
+ },
+ "karte:Palace of Assembly": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Palace_of_Assembly_Chandigarh_2006.jpg/1920px-Palace_of_Assembly_Chandigarh_2006.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "en.wikimedia/wikipedia: Palace of Assembly",
+  "treffer": "Titel"
+ },
+ "karte:Palast Kultur und Wissenschaft": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/PKiN_widziany_z_WFC.jpg/1920px-PKiN_widziany_z_WFC.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Kulturpalast (Warschau)",
+  "treffer": "Suche"
+ },
+ "karte:Palast der Sowjets": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Sovietpalace_1937_msheet.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Palast der Sowjets",
+  "treffer": "Titel"
+ },
+ "karte:Rue de Franklin": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Auguste_Perret_retusche.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Auguste Perret",
+  "treffer": "Suche"
+ },
+ "karte:Saline Royale": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/France_arc_et_senas_saline_royal_main_building_1.jpg/1920px-France_arc_et_senas_saline_royal_main_building_1.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Königliche Saline in Arc-et-Senans",
+  "treffer": "Suche"
+ },
+ "karte:Siedlung Berlin-Britz": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/df/Luftbild_Hufeisen_in_der_Hufeisensiedlung.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Hufeisensiedlung",
+  "treffer": "Suche"
+ },
+ "karte:Siedlung Frankfurt-Praunheim": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Coat_of_arms_of_Frankfurt_%28temporarily_in_Weimar_Republic%29.svg/1920px-Coat_of_arms_of_Frankfurt_%28temporarily_in_Weimar_Republic%29.svg.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Neues Frankfurt",
+  "treffer": "Suche"
+ },
+ "karte:Siedlung Rotterdam-Pendrecht": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/9/93/Lotte_Beese_und_Helmut_Schulze_c._1928.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Lotte Stam-Beese",
+  "treffer": "Suche"
+ },
+ "karte:Sowjetischer Pavillon Paris": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Paris-Expo-1937-carte_postale-00.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Weltfachausstellung Paris 1937",
+  "treffer": "Suche"
+ },
+ "karte:Stadtbibliothek Stockholm": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Stockholms_stadsbibliotek_March_2025_01.jpg/1920px-Stockholms_stadsbibliotek_March_2025_01.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Stadtbibliothek Stockholm",
+  "treffer": "Titel"
+ },
+ "karte:Strausberger Platz": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Strausberger_Platz_Berlin_April_2006_109.jpg/1920px-Strausberger_Platz_Berlin_April_2006_109.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Strausberger Platz",
+  "treffer": "Titel"
+ },
+ "karte:TWA Terminal": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Jfkairport.jpg/1920px-Jfkairport.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: TWA Flight Center",
+  "treffer": "Titel"
+ },
+ "karte:Thyssen-Hochhaus": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Thyssen_Krupp_Hochhaus_in_D%C3%BCsseldorf_%28vom_Gr%C3%BCndgens-Platz_aus%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Dreischeibenhaus",
+  "treffer": "Suche"
+ },
+ "karte:US-Generalkonsulat Frankfurt": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/911_Memorial_at_U.S._Consulate_General_Frankfurt%2C_Presenting_colors.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Amerikanisches Generalkonsulat in Frankfurt",
+  "treffer": "Suche"
+ },
+ "karte:Vitra Design Museum": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Vitra_Design_Museum.JPG/1920px-Vitra_Design_Museum.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Vitra Design Museum",
+  "treffer": "Titel"
+ },
+ "karte:Vitra Konferenzzentrum": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Vitra_Campus_Weil_am_Rhein.png/1920px-Vitra_Campus_Weil_am_Rhein.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Vitra Campus",
+  "treffer": "Suche"
+ },
+ "karte:VitraHaus": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Weil_am_Rhein_-_Vitra_Haus.jpg/1920px-Weil_am_Rhein_-_Vitra_Haus.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Vitra-Haus",
+  "treffer": "Titel"
+ },
+ "karte:Völkerbundpalast Genf": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Palais_des_Nations_Hauptgeb%C3%A4ude.jpg/1920px-Palais_des_Nations_Hauptgeb%C3%A4ude.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Palais des Nations",
+  "treffer": "Suche"
+ },
+ "karte:WUWA - Werkbundsiedlung Breslau": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Wuwa_mapa.svg/1920px-Wuwa_mapa.svg.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Werkbundsiedlung Breslau",
+  "treffer": "Suche"
+ },
+ "karte:Walking City": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/77/People_walking_in_Kotor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "en.wikimedia/wikipedia: Walkable city",
+  "treffer": "Titel"
+ },
+ "karte:Weißenhofsiedlung": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Weissenhof-Luftbild-2004.01.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Weißenhofsiedlung",
+  "treffer": "Titel"
+ },
+ "karte:Wiederaufbau Prinzipalmarkt": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/MuensterPrinzipalmarkt09.JPG/1920px-MuensterPrinzipalmarkt09.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Prinzipalmarkt",
+  "treffer": "Suche"
+ },
+ "karte:Wohnblock WBS 70": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/1._WBS_70_Block_%281%29.JPG/1920px-1._WBS_70_Block_%281%29.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: WBS 70",
+  "treffer": "Suche"
+ },
+ "karte:Wohnhaus am Kotelnitscheskaja-Ufer": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Moscow_State_University.jpg/1920px-Moscow_State_University.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Sieben Schwestern (Moskau)",
+  "treffer": "Suche"
+ },
+ "karte:Zweites Hoftheater Dresden": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Dresden_-_Semperoper_-_2013.jpg/1920px-Dresden_-_Semperoper_-_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "en.wikimedia/wikipedia: Semperoper",
+  "treffer": "Titel"
+ }
+}

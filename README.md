@@ -70,8 +70,8 @@ Günlük hatırlatma maili için sunucuda cron:
 0 8 * * *  cd /home/mustafaarslan.com/Lernify/server && /usr/bin/node scripts/erinnerung.js >> /tmp/lernify-erinnerung.log 2>&1
 ```
 
-Verwalten'deki düzeltmeler `server/data/aenderungen.json` dosyasına yazılır; bilder.json gibi
-git'e girmez, `git pull` ile çakışmaz.
+Verwalten'deki düzeltmeler `server/data/aenderungen.json` dosyasına yazılır; bu dosya
+git'e girmez, çünkü sunucuda çalışırken değişir.
 
 Uygulama telefona kurulabilir (PWA): ana ekrana eklenince tam ekran açılır, arayüz ve
 görülen resimler önbellekte tutulur.
@@ -104,7 +104,9 @@ yapılmış değişiklik varsa hiç dokunmaz.
 Her sorunun bir resmi olmalı. Katalogdaki 150 yapının resmi veri dosyasında
 duruyor; Rückblick kartları, teori soruları ve epoch soruları için resimler
 Wikipedia'dan aranır ve `server/data/bilder.json` dosyasında tutulur. Bu dosya
-git'e girmez, böylece sunucuda `git pull` ile çakışmaz.
+git'e dahildir: Coolify her dağıtımda konteyneri sıfırdan kurduğu için, sunucuda
+üretilen bir dosya kalıcı olmaz. Training ve Karteikarten resimleri doğrudan
+buradan okur, yani dosya depoda olmazsa Rückblick kartları resimsiz görünür.
 
 ```bash
 cd server
@@ -116,7 +118,9 @@ node scripts/check-images.js            # hangi soru resimsiz kaldı
 ```
 
 Veri dosyalarına yeni kart eklendiğinde resimleri de aramak gerekir; `fetch-images.js`
-sadece eksikleri dener, eskileri tekrar indirmez.
+sadece eksikleri dener, eskileri tekrar indirmez. Çalıştırdıktan sonra
+`server/data/bilder.json` dosyasını commit'lemeyi unutma, yoksa resimler canlıya
+çıkmaz.
 
 `fetch-images.js` her bulduğu resmin hangi Wikipedia maddesinden geldiğini
 yazar; tam başlık eşleşmesi yerine aramadan gelen sonuçları sonunda ayrıca
