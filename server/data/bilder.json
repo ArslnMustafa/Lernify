@@ -344,6 +344,11 @@
   "quelle": "de.wikimedia/wikipedia: Palast der Sowjets",
   "treffer": "Titel"
  },
+ "karte:Parlamentsgebäude Helsinki": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Eduskuntatalo_Helsinki_2022-09-16_09.jpg/1920px-Eduskuntatalo_Helsinki_2022-09-16_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "quelle": "commons.wikimedia/wikipedia: File:Eduskuntatalo Helsinki 2022-09-16 09.jpg",
+  "treffer": "Commons"
+ },
  "karte:Rue de Franklin": {
   "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Auguste_Perret_retusche.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "quelle": "de.wikimedia/wikipedia: Auguste Perret",
@@ -469,6 +474,11 @@
   "quelle": "en.wikimedia/wikipedia: Semperoper",
   "treffer": "Titel"
  },
+ "karte:Équipement intérieur d'une habitation": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Charlotte_Perriand_Janvier_1991.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Charlotte Perriand",
+  "treffer": "Titel"
+ },
  "theorie:1": {
   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/St_Antony.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "quelle": "de.wikimedia/wikipedia: Industrialisierung",
@@ -504,10 +514,15 @@
   "quelle": "de.wikimedia/wikipedia: Bundeshaus (Bonn)",
   "treffer": "Suche"
  },
+ "theorie:16": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Berlin_Mitte_Hansaviertel.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "en.wikimedia/wikipedia: Hansaviertel",
+  "treffer": "Titel"
+ },
  "theorie:17": {
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Julius_Posener_1934.png/1920px-Julius_Posener_1934.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "quelle": "en.wikimedia/wikipedia: Julius Posener",
-  "treffer": "Suche"
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Stamp_Germany_2004_MiNr2421_Egon_Eiermann.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Egon Eiermann",
+  "treffer": "Titel"
  },
  "theorie:18": {
   "image": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Catholic_church%2C_Paks%2C_Hungary.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -559,11 +574,6 @@
   "quelle": "de.wikimedia/wikipedia: SESC Pompéia",
   "treffer": "Titel"
  },
- "theorie:28": {
-  "image": "https://upload.wikimedia.org/wikipedia/commons/3/39/Birgit_Prinz_20180519_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "quelle": "en.wikimedia/wikipedia: List of Germany women's international footballers",
-  "treffer": "Suche"
- },
  "theorie:29": {
   "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Odile_Decq_%28cropped%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "quelle": "de.wikimedia/wikipedia: Odile Decq",
@@ -610,9 +620,9 @@
   "treffer": "Titel"
  },
  "theorie:37": {
-  "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Interior4.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "quelle": "de.wikimedia/wikipedia: Kenotaph",
-  "treffer": "Suche"
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/%C3%89tienne-Louis_Boull%C3%A9e%2C_C%C3%A9notaphe_de_Newton_-_02_-_%C3%89l%C3%A9vation_perspective.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Étienne-Louis Boullée",
+  "treffer": "Titel"
  },
  "theorie:38": {
   "image": "https://upload.wikimedia.org/wikipedia/commons/8/85/Schinkel1.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -690,9 +700,9 @@
   "treffer": "Suche"
  },
  "theorie:51": {
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Bronnenlijst_vrouwelijke_architecten_NI_8-6-2017.pdf/page1-960px-Bronnenlijst_vrouwelijke_architecten_NI_8-6-2017.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "quelle": "commons.wikimedia/wikipedia: File:Bronnenlijst vrouwelijke architecten NI 8-6-2017.pdf",
-  "treffer": "Commons"
+  "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/Margarete_Sch%C3%BCtte-Lihotzky_1997.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Margarete Schütte-Lihotzky",
+  "treffer": "Titel"
  },
  "theorie:52": {
   "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/Margarete_Sch%C3%BCtte-Lihotzky_1997.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -709,14 +719,14 @@
   "quelle": "de.wikimedia/wikipedia: Eileen Gray",
   "treffer": "Suche"
  },
+ "theorie:55": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/9/93/Lotte_Beese_und_Helmut_Schulze_c._1928.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Lotte Stam-Beese",
+  "treffer": "Titel"
+ },
  "theorie:56": {
   "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/Zaha_Hadid_in_Heydar_Aliyev_Cultural_center_in_Baku_nov_2013.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "quelle": "de.wikimedia/wikipedia: Zaha Hadid",
-  "treffer": "Suche"
- },
- "theorie:57": {
-  "image": "https://upload.wikimedia.org/wikipedia/commons/d/df/Quantimet720.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "quelle": "de.wikimedia/wikipedia: Digitale Bildanalyse",
   "treffer": "Suche"
  },
  "theorie:6": {
