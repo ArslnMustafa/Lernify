@@ -529,9 +529,54 @@
   "quelle": "de.wikimedia/wikipedia: Charles Jencks",
   "treffer": "Titel"
  },
+ "theorie:24": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Rahmenbau_Komplettansicht_documenta6.jpg/1920px-Rahmenbau_Komplettansicht_documenta6.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Haus-Rucker-Co",
+  "treffer": "Titel"
+ },
+ "theorie:25": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Munich_-_Olympiapark_3.jpg/1920px-Munich_-_Olympiapark_3.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Frei Otto",
+  "treffer": "Titel"
+ },
+ "theorie:26": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Blick_vom_Olympiaberg_auf_das_Olympiastadion.jpg/1920px-Blick_vom_Olympiaberg_auf_das_Olympiastadion.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "de.wikimedia/wikipedia: Olympiastadion München",
+  "treffer": "Suche"
+ },
+ "theorie:27": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Pompeia1_aussen.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: SESC Pompéia",
+  "treffer": "Titel"
+ },
+ "theorie:28": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/3/39/Birgit_Prinz_20180519_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "en.wikimedia/wikipedia: List of Germany women's international footballers",
+  "treffer": "Suche"
+ },
+ "theorie:29": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Odile_Decq_%28cropped%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Odile Decq",
+  "treffer": "Titel"
+ },
  "theorie:3": {
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Dessau_Bauhaus-Geb%C3%A4ude_asv2024-06_img1.jpg/1920px-Dessau_Bauhaus-Geb%C3%A4ude_asv2024-06_img1.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "quelle": "de.wikimedia/wikipedia: Bauhausgebäude Dessau",
+  "treffer": "Titel"
+ },
+ "theorie:30": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/L%C3%A1szl%C3%B3_Moholy-Nagy_by_Hugo_Erfurth%2C_c._1930_.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: László Moholy-Nagy",
+  "treffer": "Titel"
+ },
+ "theorie:31": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Bundesarchiv_Bild_183-1986-0424-304%2C_Berlin%2C_Palast_der_Republik.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Palast der Republik",
+  "treffer": "Titel"
+ },
+ "theorie:32": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Bundesarchiv_Bild_183-1986-0424-304%2C_Berlin%2C_Palast_der_Republik.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Palast der Republik",
   "treffer": "Titel"
  },
  "theorie:4": {
