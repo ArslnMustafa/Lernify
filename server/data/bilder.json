@@ -494,10 +494,40 @@
   "quelle": "de.wikimedia/wikipedia: Bundeshaus (Bonn)",
   "treffer": "Suche"
  },
+ "theorie:17": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Julius_Posener_1934.png/1920px-Julius_Posener_1934.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": "en.wikimedia/wikipedia: Julius Posener",
+  "treffer": "Suche"
+ },
+ "theorie:18": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Catholic_church%2C_Paks%2C_Hungary.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Organische Architektur",
+  "treffer": "Titel"
+ },
+ "theorie:19": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Berlin_karlmarxallee_kl.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Karl-Marx-Allee",
+  "treffer": "Titel"
+ },
  "theorie:2": {
   "image": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Fagus_Gropius_Hauptgebaeude_200705_wiki_front.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "quelle": "de.wikimedia/wikipedia: Moderne (Architektur)",
   "treffer": "Suche"
+ },
+ "theorie:20": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/79/Ludwigshafen_Friesenheim_Klinikum_Ring_des_Seyns1.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Kunst am Bau",
+  "treffer": "Titel"
+ },
+ "theorie:21": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/BinzBushaltestelle_M%C3%BCther_2010_W.jpg/1920px-BinzBushaltestelle_M%C3%BCther_2010_W.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "quelle": "commons.wikimedia/wikipedia: File:BinzBushaltestelle Müther 2010 W.jpg",
+  "treffer": "Commons"
+ },
+ "theorie:22": {
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Jencks_046_b%26w.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": "de.wikimedia/wikipedia: Charles Jencks",
+  "treffer": "Titel"
  },
  "theorie:3": {
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Dessau_Bauhaus-Geb%C3%A4ude_asv2024-06_img1.jpg/1920px-Dessau_Bauhaus-Geb%C3%A4ude_asv2024-06_img1.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
