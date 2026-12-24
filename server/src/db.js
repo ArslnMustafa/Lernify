@@ -76,18 +76,6 @@ db.exec(`
     questions TEXT NOT NULL
   );
 
-  CREATE TABLE IF NOT EXISTS ausgaben (
-    id INTEGER PRIMARY KEY AUTOINCREMENT,
-    user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
-    datum TEXT NOT NULL,
-    cent INTEGER NOT NULL,
-    kategorie TEXT NOT NULL,
-    notiz TEXT NOT NULL DEFAULT '',
-    created_at TEXT NOT NULL DEFAULT (datetime('now'))
-  );
-
-  CREATE INDEX IF NOT EXISTS ausgaben_user_datum ON ausgaben(user_id, datum);
-
   CREATE TABLE IF NOT EXISTS attempts (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     exam_id INTEGER NOT NULL REFERENCES exams(id) ON DELETE CASCADE,
